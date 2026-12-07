@@ -1,0 +1,12 @@
+1- array
+
+--network-- 
+Who is the client? Google Chrome browser
+
+Who is the server? Google web server
+
+Who is the end-user? the person using the browser
+
+The HTTP method used in this case: GET
+
+A suitable HTTP status code: 200 OK
